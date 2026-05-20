@@ -1,0 +1,14 @@
+C:\Users\timmy\desktop\TimSharp\TimSharp\bin\Debug\net10.0\TimSharp.exe
+C:\Users\timmy\desktop\TimSharp\TimSharp\bin\Debug\net10.0\TimSharp.deps.json
+C:\Users\timmy\desktop\TimSharp\TimSharp\bin\Debug\net10.0\TimSharp.runtimeconfig.json
+C:\Users\timmy\desktop\TimSharp\TimSharp\bin\Debug\net10.0\TimSharp.dll
+C:\Users\timmy\desktop\TimSharp\TimSharp\bin\Debug\net10.0\TimSharp.pdb
+C:\Users\timmy\desktop\TimSharp\TimSharp\obj\Debug\net10.0\TimSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\timmy\desktop\TimSharp\TimSharp\obj\Debug\net10.0\TimSharp.AssemblyInfoInputs.cache
+C:\Users\timmy\desktop\TimSharp\TimSharp\obj\Debug\net10.0\TimSharp.AssemblyInfo.cs
+C:\Users\timmy\desktop\TimSharp\TimSharp\obj\Debug\net10.0\TimSharp.csproj.CoreCompileInputs.cache
+C:\Users\timmy\desktop\TimSharp\TimSharp\obj\Debug\net10.0\TimSharp.dll
+C:\Users\timmy\desktop\TimSharp\TimSharp\obj\Debug\net10.0\refint\TimSharp.dll
+C:\Users\timmy\desktop\TimSharp\TimSharp\obj\Debug\net10.0\TimSharp.pdb
+C:\Users\timmy\desktop\TimSharp\TimSharp\obj\Debug\net10.0\TimSharp.genruntimeconfig.cache
+C:\Users\timmy\desktop\TimSharp\TimSharp\obj\Debug\net10.0\ref\TimSharp.dll
